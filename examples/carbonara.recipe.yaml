@@ -1,0 +1,46 @@
+id: pasta-carbonara
+name: Pasta Carbonara
+version: 1.1.0
+origin:
+  source_repo: https://github.com/you/NFork
+  fork_of: pasta-carbonara@1.0.0
+metadata:
+  cuisine: Italian
+  tags: [quick, comfort]
+  servings: 2
+  time:
+    prep_min: 10
+    cook_min: 15
+  allergens: [egg, dairy, gluten]
+  nutrition_per_serving:
+    calories: 650
+    protein_g: 30
+    fat_g: 28
+    carbs_g: 65
+ingredients:
+  - item: spaghetti
+    qty: 200
+    unit: g
+  - item: guanciale
+    qty: 100
+    unit: g
+  - item: egg yolks
+    qty: 3
+    unit: pcs
+  - item: pecorino romano, grated
+    qty: 60
+    unit: g
+  - item: black pepper, freshly ground
+    qty: 2
+    unit: tsp
+steps:
+  - Boil pasta in salted water until al dente.
+  - Render guanciale until crisp; reserve fat.
+  - Temper yolks with pecorino + pepper; loosen with pasta water.
+  - Toss pasta off heat with yolk mixture + guanciale fat; finish with guanciale.
+notes:
+  - No cream. Adjust pepper to taste.
+  - Save extra pasta water for texture.
+changelog:
+  - version: 1.1.0
+    changes: Increased pepper, clarified tempering step.

@@ -1,0 +1,9 @@
+id: week-01
+name: Week 01 Menu
+recipes:
+  - id: pasta-carbonara@1.1.0
+  - id: vegan-ramen@0.9.0
+shopping_list:
+  merge_duplicates: true
+exports:
+  formats: [md]

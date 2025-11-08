@@ -1,0 +1,50 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: NFork Recipe
+type: object
+required: [id, name, version, ingredients, steps]
+properties:
+  id: { type: string, pattern: "^[a-z0-9-]+$" }
+  name: { type: string }
+  version: { type: string, pattern: "^\d+\.\d+\.\d+$" }
+  origin:
+    type: object
+    properties:
+      source_repo: { type: string }
+      fork_of: { type: string }
+  metadata:
+    type: object
+    properties:
+      cuisine: { type: string }
+      tags: { type: array, items: { type: string } }
+      servings: { type: integer, minimum: 1 }
+      time:
+        type: object
+        properties:
+          prep_min: { type: integer, minimum: 0 }
+          cook_min: { type: integer, minimum: 0 }
+      allergens: { type: array, items: { type: string } }
+      nutrition_per_serving:
+        type: object
+        properties:
+          calories: { type: number }
+          protein_g: { type: number }
+          fat_g: { type: number }
+          carbs_g: { type: number }
+  ingredients:
+    type: array
+    items:
+      type: object
+      required: [item, qty, unit]
+      properties:
+        item: { type: string }
+        qty: { type: number }
+        unit: { type: string }
+  steps: { type: array, items: { type: string }, minItems: 1 }
+  notes: { type: array, items: { type: string } }
+  changelog:
+    type: array
+    items:
+      type: object
+      properties:
+        version: { type: string }
+        changes: { type: string }

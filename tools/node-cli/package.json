@@ -1,0 +1,12 @@
+{
+  "name": "nfork",
+  "version": "0.1.0",
+  "bin": {
+    "nfork": "index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "yaml": "^2.6.0",
+    "ajv": "^8.17.1"
+  }
+}

@@ -1,0 +1,44 @@
+id: vegan-ramen
+name: Vegan Ramen
+version: 0.9.0
+origin:
+  source_repo: https://github.com/you/NFork
+metadata:
+  cuisine: Japanese
+  tags: [vegan, broth, cozy]
+  servings: 2
+  time:
+    prep_min: 15
+    cook_min: 25
+  allergens: [gluten, soy]
+  nutrition_per_serving:
+    calories: 520
+    protein_g: 18
+    fat_g: 14
+    carbs_g: 82
+ingredients:
+  - item: ramen noodles
+    qty: 200
+    unit: g
+  - item: vegetable broth
+    qty: 750
+    unit: ml
+  - item: miso paste
+    qty: 2
+    unit: tbsp
+  - item: shiitake mushrooms
+    qty: 100
+    unit: g
+  - item: tofu, firm
+    qty: 150
+    unit: g
+  - item: scallions, sliced
+    qty: 2
+    unit: pcs
+steps:
+  - Simmer broth with mushrooms for 10 min.
+  - Whisk miso with a little hot broth; add back.
+  - Pan‑sear tofu cubes until golden; add to bowls.
+  - Boil noodles separately; combine and top with scallions.
+notes:
+  - Add chili oil for heat.
